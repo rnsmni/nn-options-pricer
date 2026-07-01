@@ -1,0 +1,8 @@
+torch
+torchsde
+yfinance
+numpy
+matplotlib
+scipy
+pandas
+pytest

@@ -1,0 +1,17 @@
+[project]
+name = "nn-option-pricer"
+version = "0.1.0"
+description = "Neural network and neural SDE option pricing vs Black-Scholes baseline"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "torchsde",
+    "yfinance",
+    "numpy",
+    "matplotlib",
+    "scipy",
+    "pandas",
+]
+
+[tool.setuptools.packages.find]
+include = ["nn_option_pricer*"]
